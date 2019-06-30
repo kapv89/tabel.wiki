@@ -57,7 +57,7 @@ module.exports = (orm) => {
   // table definitions go over here.
 };
 ```
-This file is used for __table definitions__. You can read more about them [here](/table-definitions.html).
+This file is used for __table definitions__. You can read more about them [here](table-definitions).
 
 ---
 
@@ -89,7 +89,7 @@ this.exports = {
 **/
 ```
 
-Each property of `orm.exports` object is discussed in detail over [here](/orm-exports.html).
+Each property of `orm.exports` object is discussed in detail over [here](orm-exports).
 With this sort of setup you can access the most used exports in a simple manner like shown below:
 
 ```js
