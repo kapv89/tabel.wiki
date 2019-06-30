@@ -24,4 +24,4 @@ Hence, __tabel__ is bound to change the way you think when working with relation
 $ npm install --save tabel
 ```
 
-### Next > [Philosophy](Philosophy)
+### Next > [Philosophy](philosophy)
