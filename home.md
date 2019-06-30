@@ -2,7 +2,7 @@ title: Home
 ---
 
 # tabel ORM
-#### V2.6.11
+#### V2.6.14
 #### [npm](https://www.npmjs.com/package/tabel)
 #### [github](https://github.com/fractaltech/tabel)
 
