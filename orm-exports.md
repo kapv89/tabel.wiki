@@ -3,7 +3,7 @@ title: ORM Exports
 
 # ORM Exports
 
-In this section we will look at all the properties of the [`orm.exports` object](/getting-started.html#index-js) from the [getting-started](/getting-started.html) section. Let's take a look at the relevant piece of code again:
+In this section we will look at all the properties of the [`orm.exports` object](getting-started#index-js) from the [getting-started](getting-started) section. Let's take a look at the relevant piece of code again:
 
 ```js
 const Tabel = require('tabel');
@@ -43,7 +43,7 @@ The orm object which orchestrates everything. Can be used in fancy ways to defin
 
 ## `table`
 #### `const {table} = require('orm')`
-The main function which is used to work with database-tables. Has been covered thoroughly in the docs. If you need to revise, just revisit [query-building section](/query-building.html).
+The main function which is used to work with database-tables. Has been covered thoroughly in the docs. If you need to revise, just revisit [query-building section](query-building).
 
 ---
 
