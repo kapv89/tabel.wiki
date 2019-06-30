@@ -3,9 +3,9 @@ title: Table Definitions
 
 # Table Definitions
 
-Let's assume you have created the tables `users` and `posts` as show in the [example](/migrations.html#Example) in the section on [Migrations](/migrations.html).
+Let's assume you have created the tables `users` and `posts` as show in the [example](migrations#Example) in the section on [Migrations](migrations).
 
-The next step is to define these tables for the ORM. This is done in the file [`orm/tables.js`](/getting-started.html#tables-js) show in the [Getting Started](/getting-started.html) section.
+The next step is to define these tables for the ORM. This is done in the file [`orm/tables.js`](getting-started#tables-js) show in the [Getting Started](getting-started) section.
 
 `orm/tables.js`
 ```js
@@ -158,7 +158,7 @@ function getUsers(params={}) {
 
 The table `posts` will be joined only once, even when the `joinPosts` method gets called twice. Once under the `if` statement, and once in the __joint__ `joinComments()`. Because of this nature of joints, they don't accept any arguments. Even if you define arguments on joints, and call joints with some values for those arguments, the arguments will receive `undefined` as their value.
 
-However, unless you are doing something really complicated, you won't need to use joints to join tables. Just define your relations properly, and you can use a very powerful feature named [__relation joins__](/relationships.html).
+However, unless you are doing something really complicated, you won't need to use joints to join tables. Just define your relations properly, and you can use a very powerful feature named [__relation joins__](relationships).
 
 ---
 
@@ -196,7 +196,7 @@ orm.defineTable({
   }
 });
 ```
-Relations are covered in more detail in the [Relationships Section](/relationships.html).
+Relations are covered in more detail in the [Relationships Section](relationships).
 
 ---
 
