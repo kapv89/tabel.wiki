@@ -33,12 +33,12 @@ migrate(ormConfig);
 
 ## Commands
 
-1. [`make`](/migrations.html#make)
-2. [`latest`](/migrations.html#latest)
-3. [`rollback`](/migrations.html#rollback)
-4. [`version`](/migrations.html#version)
-5. [`reset`](/migrations.html#reset)
-6. [`refresh`](/migrations.html#refresh)
+1. [`make`](migrations#make)
+2. [`latest`](migrations#latest)
+3. [`rollback`](migrations#rollback)
+4. [`version`](migrations#version)
+5. [`reset`](migrations#reset)
+6. [`refresh`](migrations#refresh)
 
 ---
 
@@ -116,7 +116,7 @@ Reset all migrations and migrate back to the latest migration.
 
 Let's create two tables named `users` & `posts` using migrations.
 
-Assuming you have set up [`migrate.js`](/migrations.html#migrate.js) as shown in the [migrations](/migrations.html) section, run the following commands:
+Assuming you have set up [`migrate.js`](migrations#migrate.js) as shown in the [migrations](migrations) section, run the following commands:
 
 1. `npm run migrate make CreateUsersTable`
 2. `npm run migrate make CreatePostsTable`
@@ -172,7 +172,7 @@ Now run the following command to create these two tables in the database:
 npm run migrate latest
 ```
 
-(PS: We have used UUID columns for our primary key because there are several advantages that UUIDs have over auto-increment IDs. You can read about these advantages [here](https://medium.com/@Mareks_082/auto-increment-keys-vs-uuid-a74d81f7476a). __tabel__ ORM can generate UUIDs for your tables on the fly(see [table definitions](/table-definitions.html). You can use __tabel__ ORM with auto-increment IDs too.)
+(PS: We have used UUID columns for our primary key because there are several advantages that UUIDs have over auto-increment IDs. You can read about these advantages [here](https://medium.com/@Mareks_082/auto-increment-keys-vs-uuid-a74d81f7476a). __tabel__ ORM can generate UUIDs for your tables on the fly(see [table definitions](table-definitions). You can use __tabel__ ORM with auto-increment IDs too.)
 
 ---
 
