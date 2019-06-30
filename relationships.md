@@ -7,7 +7,7 @@ title: Relationships
 
 ## Definition
 
-__tabel__ ORM provides 8 different types of relations that can be defined between tables. Relationships are defined in [table-definitions](/table-definitions.html#relations). For ease of the reader, an example of defining relationships is given below:
+__tabel__ ORM provides 8 different types of relations that can be defined between tables. Relationships are defined in [table-definitions](table-definitions#relations). For ease of the reader, an example of defining relationships is given below:
 
 ```js
 orm.defineTable({
@@ -56,14 +56,14 @@ async function getPostsWithAuthorForIds(ids=[]) {
 }
 ```
 
-Ex 2. __Nested Eager-Load__: Suppose [`posts-manyToMany-tags`](/relationships.html#manyToMany), fetch a list of `users`, eager-load related `posts`, and `tags` related to each `post`:
+Ex 2. __Nested Eager-Load__: Suppose [`posts-manyToMany-tags`](relationships#manyToMany), fetch a list of `users`, eager-load related `posts`, and `tags` related to each `post`:
 ```js
 async function getUsersWithPostsAndTagsForIds(ids=[]) {
   return await table('users').eagerLoad('posts.tags').whereIn('id', ids).all();
 }
 ```
 
-Ex 3. Suppose `comments` have __soft-deletes__ implemented on them, which means that there is a column `is_deleted` in the `comments` table. We would have defined a [__scope__](/table-definitions.html#Scopes) on the `comments` table, called `whereNotDeleted()`. This scope definition will look something like this:
+Ex 3. Suppose `comments` have __soft-deletes__ implemented on them, which means that there is a column `is_deleted` in the `comments` table. We would have defined a [__scope__](table-definitions#Scopes) on the `comments` table, called `whereNotDeleted()`. This scope definition will look something like this:
 
 ```js
 orm.defineTable({
@@ -124,7 +124,7 @@ That's all on eager-loading. All the approaches shown work well with each other.
 
 ## Relation-Joins
 
-When you define relationships in a table-definition, they give you the ability to join related(or intermediary, in the case of [manyToMany](/relationships.html#manyToMany), and [hasManyThrough](/relationships.html#hasManyThrough)) tables to the main table, at the time of performing a query on the main table. This feature may sound complex, but is, in fact very easy to use.
+When you define relationships in a table-definition, they give you the ability to join related(or intermediary, in the case of [manyToMany](relationships#manyToMany), and [hasManyThrough](relationships#hasManyThrough)) tables to the main table, at the time of performing a query on the main table. This feature may sound complex, but is, in fact very easy to use.
 
 Consider the following table-definitions:
 
@@ -196,7 +196,7 @@ The relationships in the above shown table-definitions can be summarised as foll
 3. `comments` - `belongsTo` - `posts`
 4. `tags` - `manyToMany` - `posts` - via pivot - `post_tag`
 
-Now that we have defined these relationships, we can perform `join` operations across these tables very, very easily. These join operations are implemented using [__joints__](/table-definitions.html#Joints), hence, you can use the join operations freely, without bothering about attempting to double-join a table. Examples below:
+Now that we have defined these relationships, we can perform `join` operations across these tables very, very easily. These join operations are implemented using [__joints__](table-definitions#Joints), hence, you can use the join operations freely, without bothering about attempting to double-join a table. Examples below:
 
 Example 1: Fetch posts which have comments by a certain user:
 ```js
