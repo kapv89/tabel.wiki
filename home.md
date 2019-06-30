@@ -8,7 +8,7 @@ title: Home
 
 An orm for PostgreSQL, built over [knex.js](http://knexjs.org/), which works with plain javascript objects and arrays.
 
-__tabel__ is different from other ORMs in 2 ways.
+__tabel__ is different from other ORMs in 9 ways.
 1. __tabel__ does away with model classes and focuses on providing you functions using which you can work with your database with plain JS objects and arrays.
 2. Using __tabel__, instead of building a "model-layer", you focus on creating a __domain-language__ in the form of functions for various domain concepts in your software.
 
