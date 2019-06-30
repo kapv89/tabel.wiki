@@ -90,13 +90,13 @@ async function getRowsByCompositeKeys(keys=[]) {
   return await table('foo_bar').whereKey(keys).all();
 }
 ```
-Refer to the [table-definitions](/table-definitions.html#Full-Config) section to read up on how to set up `key` columns.
+Refer to the [table-definitions](table-definitions#Full-Config) section to read up on how to set up `key` columns.
 
 ---
 
 ## `.orWhereKey`
 #### `.orWhereKey(keyCondition)`
-Same as [`.whereKey`](/query-building.html#whereKey) method, just adds an `or where` clause instead of a `where` clause to the query chain, on the table's key columns.
+Same as [`.whereKey`](query-building#whereKey) method, just adds an `or where` clause instead of a `where` clause to the query chain, on the table's key columns.
 
 ---
 
@@ -139,19 +139,19 @@ const posts = await table('posts').where('created_at', '>', someDate).all();
 
 ## `.orWhere`
 #### `.orWhere(...args)`
-Same as [`.where`](/query-building.html#where) method, just adds an `or where` clause instead of a `where` clause to the query chain.
+Same as [`.where`](query-building#where) method, just adds an `or where` clause instead of a `where` clause to the query chain.
 
 ---
 
 ## `.whereNot`
 #### `.whereNot(...args)`
-Same as [`.where`](/query-building.html#where) method, just adds a `where not` clause instead of a `where` clause to the query chain.
+Same as [`.where`](query-building#where) method, just adds a `where not` clause instead of a `where` clause to the query chain.
 
 ---
 
 ## `.orWhereNot`
 #### `.orWhereNot(...args)`
-Same as [`.whereNot`](/query-building.html#whereNot) method, just adds a `or where not` clause instead of a `where not` clause to the query chain.
+Same as [`.whereNot`](query-building#whereNot) method, just adds a `or where not` clause instead of a `where not` clause to the query chain.
 
 ---
 
@@ -180,20 +180,20 @@ async function getPostsByIdAndTities(idTitlesList=[]) {
 
 ## `.orWhereIn`
 #### `.orWhereIn(key, values)`
-Same as [`.whereIn`](/query-building.html#whereIn) method, just adds a `or where ... in ...` clause instead of a `where ... in ...` clause to the query chain.
+Same as [`.whereIn`](query-building#whereIn) method, just adds a `or where ... in ...` clause instead of a `where ... in ...` clause to the query chain.
 
 ---
 
 ## `.whereNotIn`
 #### `.whereNotIn(key, values)`
-Same as [`.whereIn`](/query-building.html#whereIn) method, just adds a `where ... not in ...` clause instead of a `where ... in ...` clause to the query chain.
+Same as [`.whereIn`](query-building#whereIn) method, just adds a `where ... not in ...` clause instead of a `where ... in ...` clause to the query chain.
 
 
 ---
 
 ## `.orWhereNotIn`
 #### `.orWhereNotIn(key, values)`
- Same as [`.whereNotIn`](/query-building.html#whereIn) method, just adds a `or where ... not in ...` clause instead of a `where ... not in ...` clause to the query chain.
+ Same as [`.whereNotIn`](query-building#whereIn) method, just adds a `or where ... not in ...` clause instead of a `where ... not in ...` clause to the query chain.
 
 ---
 
@@ -213,19 +213,19 @@ async function getPostsWithoutComments() {
 
 ## `.orWhereNull`
 #### `.orWhereNull(field)`
-Same as [`.whereNull`](/query-building.html#whereNull) method, just adds a `or where ... is null` instead of a `where ... is null` clause to the query chain.
+Same as [`.whereNull`](query-building#whereNull) method, just adds a `or where ... is null` instead of a `where ... is null` clause to the query chain.
 
 ---
 
 ## `.whereNotNull`
 #### `.whereNotNull(field)`
-Same as [`.whereNull`](/query-building.html#whereNull) method, just adds a `where ... is not null` instead of a `where ... is null` clause to the query chain.
+Same as [`.whereNull`](query-building#whereNull) method, just adds a `where ... is not null` instead of a `where ... is null` clause to the query chain.
 
 ---
 
 ## `.orWhereNotNull`
 #### `.orWhereNotNull(field)`
-Same as [`.whereNotNull`](/query-building.html#whereNotNull) method, just adds a `or where ... is not null` instead of a `where ... is not null` clause to the query chain.
+Same as [`.whereNotNull`](query-building#whereNotNull) method, just adds a `or where ... is not null` instead of a `where ... is not null` clause to the query chain.
 
 ---
 
@@ -242,19 +242,19 @@ async function getPostsBetweenDates(minDate, maxDate) {
 
 ## `.orWhereBetween`
 #### `.orWhereBetween(field, [min, max])`
-Same as [`.whereBetween`](/query-building.html#whereBetween) method, just adds a `or where ... between ... and ...` instead of a `where ... between ... and ...` clause to the query chain.
+Same as [`.whereBetween`](query-building#whereBetween) method, just adds a `or where ... between ... and ...` instead of a `where ... between ... and ...` clause to the query chain.
 
 ---
 
 ## `.whereNotBetween`
 #### `.whereNotBetween(field, [min, max])`
-Same as [`.whereBetween`](/query-building.html#whereBetween) method, just adds a `where ... not between ... and ...` instead of a `where ... between ... and ...` clause to the query chain.
+Same as [`.whereBetween`](query-building#whereBetween) method, just adds a `where ... not between ... and ...` instead of a `where ... between ... and ...` clause to the query chain.
 
 ---
 
 ## `.orWhereNotBetween`
 #### `.orWhereNotBetween(field, [min, max])`
-Same as [`.whereNotBetween`](/query-building.html#whereNotBetween) method, just adds a `or where ... not between ... and ...` instead of a `where ... not between ... and ...` clause to the query chain.
+Same as [`.whereNotBetween`](query-building#whereNotBetween) method, just adds a `or where ... not between ... and ...` instead of a `where ... not between ... and ...` clause to the query chain.
 
 ---
 
@@ -274,7 +274,7 @@ async function getPostsByTitle(title='') {
 
 ## `.orWhereRaw`
 #### `.orWhereRaw(condition, bindings)`
-Same as [`whereRaw`](/query-building.html#whereRaw) method, just adds a `or where ...` clause instead of a `where ...` clause to the query chcain
+Same as [`whereRaw`](query-building#whereRaw) method, just adds a `or where ...` clause instead of a `where ...` clause to the query chcain
 
 ---
 
@@ -299,7 +299,7 @@ const posts = await table('posts').limit(10).all();
 
 ## `.forPage`
 #### `.forPage(page, perPage)`
-Adds a `limit ... offset ...` clause to the query chain based on `page` and `perPage`. If `perPage` argument is not provided, value from [table-definition](/table-definitions.html#Full-Config) is used. Example below:
+Adds a `limit ... offset ...` clause to the query chain based on `page` and `perPage`. If `perPage` argument is not provided, value from [table-definition](table-definitions#Full-Config) is used. Example below:
 ```js
 const posts = await table('posts').forPage(2, 25).all();
 ```
@@ -402,7 +402,7 @@ const posts = await table('posts')
 
 ## `.leftJoin`
 #### `.leftJoin(tableName, ...args)`
-Similar to [`.join`](/query-building.html#join). Just applies a left join instead of a join.
+Similar to [`.join`](query-building#join). Just applies a left join instead of a join.
 
 ---
 
