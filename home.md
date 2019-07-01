@@ -6,7 +6,7 @@ title: Home
 #### [npm](https://www.npmjs.com/package/tabel)
 #### [github](https://github.com/fractaltech/tabel)
 
-__tabel is an Object-Relational-Mapper for PostgreSQL, built over [knex.js](http://knexjs.org/). __tabel__ is an evolutionary leap in ORM architecture. I studied the activerecord-pattern by digging into the implementations of __Eloquent__, and rails' __ActiveRecord__, and some digging into __TypeORM__ was done later just to compare it with __tabel__ (PS: __TypeORM__ is a datamapper).
+__tabel is an Object-Relational-Mapper for PostgreSQL, built over [knex.js](http://knexjs.org/). __tabel__ is an evolutionary leap in ORM architecture. I studied the activerecord-pattern by digging into the implementations of __Eloquent__, and rails' __ActiveRecord__, and some digging into __TypeORM__ was done later just to compare it with __tabel__ (PS: __TypeORM__ is a datamapper-pattern ORM).
 
 __tabel__ is different from other ORMs in 9 ways.
 
